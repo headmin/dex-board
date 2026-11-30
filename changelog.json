@@ -1,5 +1,18 @@
 [
   {
+    "sha": "3031e070076b53912086cdae334dddeaa9a1831c",
+    "short_sha": "3031e07007",
+    "author": "Steven Palmesano",
+    "email": "3100993+spalmesano0@users.noreply.github.com",
+    "message": "Add new Fleet process name to FDA profile (#59872)",
+    "timestamp": "2026-11-30T09:35:46-06:00",
+    "insertions": 29,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/macos/configuration-profiles/full-disk-access-for-fleetd.mobileconfig"
+    ]
+  },
+  {
     "sha": "a57b918c0e3e2c3648a8d2691ba11105b9d68211",
     "short_sha": "a57b918c0e",
     "author": "Allen Houchins",
@@ -7297,19 +7310,6 @@
     "email": "32207388+allenhouchins@users.noreply.github.com",
     "message": "Update 1Password macOS version number to 8.10.75 (#28716)",
     "timestamp": "2025-04-30T19:26:40-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/policies/update-1password.yml"
-    ]
-  },
-  {
-    "sha": "4ff440d91f79ca184a8a4d87ef8b98351b510622",
-    "short_sha": "4ff440d91f",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update 1Password macOS version number to 8.10.74 (#28649)",
-    "timestamp": "2025-04-29T13:57:19-05:00",
     "insertions": 1,
     "deletions": 1,
     "files": [

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-30T05:04:11Z",
+  "generated": "2026-11-30T17:45:22Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "a57b918c0e3e2c3648a8d2691ba11105b9d68211",
-    "short_sha": "a57b918c0e",
-    "message": "Bump Linux OS up-to-date policy: Debian 13.8+deb13u7->13.8+deb13u8 (#59551)",
-    "timestamp": "2026-11-22T23:00:23-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/a57b918c0e3e2c3648a8d2691ba11105b9d68211"
+    "sha": "3031e070076b53912086cdae334dddeaa9a1831c",
+    "short_sha": "3031e07007",
+    "message": "Add new Fleet process name to FDA profile (#59872)",
+    "timestamp": "2026-11-30T09:35:46-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/3031e070076b53912086cdae334dddeaa9a1831c"
   },
   "fleets": [
     {
