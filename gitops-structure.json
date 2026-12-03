@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-02T09:44:25Z",
+  "generated": "2026-12-03T14:07:03Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "3031e070076b53912086cdae334dddeaa9a1831c",
-    "short_sha": "3031e07007",
-    "message": "Add new Fleet process name to FDA profile (#59872)",
-    "timestamp": "2026-11-30T09:35:46-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/3031e070076b53912086cdae334dddeaa9a1831c"
+    "sha": "1b249b8248f2669e0d5ad96a0b4e5937be7723f3",
+    "short_sha": "1b249b8248",
+    "message": "Bump Linux Claude Desktop patch policy to 18.19841.1 (#60594)",
+    "timestamp": "2026-12-02T15:36:16-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/1b249b8248f2669e0d5ad96a0b4e5937be7723f3"
   },
   "fleets": [
     {

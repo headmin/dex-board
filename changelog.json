@@ -1,5 +1,18 @@
 [
   {
+    "sha": "1b249b8248f2669e0d5ad96a0b4e5937be7723f3",
+    "short_sha": "1b249b8248",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux Claude Desktop patch policy to 18.19841.1 (#60594)",
+    "timestamp": "2026-12-02T15:36:16-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "3031e070076b53912086cdae334dddeaa9a1831c",
     "short_sha": "3031e07007",
     "author": "Steven Palmesano",
@@ -7301,19 +7314,6 @@
     "deletions": 8,
     "files": [
       "it-and-security/lib/windows/configuration-profiles/password.xml"
-    ]
-  },
-  {
-    "sha": "d900478947bddf0f7d487990bcad8533194e7628",
-    "short_sha": "d900478947",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update 1Password macOS version number to 8.10.75 (#28716)",
-    "timestamp": "2025-04-30T19:26:40-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/policies/update-1password.yml"
     ]
   }
 ]
