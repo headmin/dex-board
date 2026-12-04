@@ -1,5 +1,35 @@
 [
   {
+    "sha": "84dc16b11c56224600a6d80ab802d4a0b6e5c11e",
+    "short_sha": "84dc16b11c",
+    "author": "claude[bot]",
+    "email": "209825114+claude[bot]@users.noreply.github.com",
+    "message": "Auto-patch iMazing on Macs when the app is closed (#60706)",
+    "timestamp": "2026-12-03T12:48:24-06:00",
+    "insertions": 19,
+    "deletions": 0,
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/all/labels/macs-with-fleet-maintained-apps-installed.yml",
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
+    "sha": "665e60ab104bffd0105c093b637004ac3d24f142",
+    "short_sha": "665e60ab10",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Update dogfood GitOps for Fleet 5 removed keys (#60731)",
+    "timestamp": "2026-12-03T12:42:59-06:00",
+    "insertions": 2,
+    "deletions": 8,
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml",
+      "it-and-security/lib/windows/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
     "sha": "1b249b8248f2669e0d5ad96a0b4e5937be7723f3",
     "short_sha": "1b249b8248",
     "author": "Allen Houchins",
@@ -7288,32 +7318,6 @@
     "deletions": 1,
     "files": [
       "it-and-security/lib/macos/policies/latest-macos.yml"
-    ]
-  },
-  {
-    "sha": "abe4bce12a834a3f34cd3173e3efcc75f649489c",
-    "short_sha": "abe4bce12a",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update santa-test-devices.yml (#28804)",
-    "timestamp": "2025-05-05T11:27:27-05:00",
-    "insertions": 1,
-    "deletions": 0,
-    "files": [
-      "it-and-security/lib/all/labels/santa-test-devices.yml"
-    ]
-  },
-  {
-    "sha": "de3881110390844d2262488c022efdbb42e2e5d8",
-    "short_sha": "de38811103",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update password.xml (#28802)",
-    "timestamp": "2025-05-05T11:16:12-05:00",
-    "insertions": 29,
-    "deletions": 8,
-    "files": [
-      "it-and-security/lib/windows/configuration-profiles/password.xml"
     ]
   }
 ]
