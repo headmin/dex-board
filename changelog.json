@@ -1,5 +1,18 @@
 [
   {
+    "sha": "5120a2346fdd1e837c9ff76596ef9d6b2a18af50",
+    "short_sha": "5120a2346f",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Keep retrying the Fleet Desktop.app install after failed attempts (#60891)",
+    "timestamp": "2026-12-04T14:48:41-06:00",
+    "insertions": 1,
+    "deletions": 0,
+    "files": [
+      "it-and-security/lib/macos/policies/fleet-desktop-installed.yml"
+    ]
+  },
+  {
     "sha": "84dc16b11c56224600a6d80ab802d4a0b6e5c11e",
     "short_sha": "84dc16b11c",
     "author": "claude[bot]",
@@ -7305,19 +7318,6 @@
     "deletions": 1,
     "files": [
       "it-and-security/lib/macos/policies/update-1password.yml"
-    ]
-  },
-  {
-    "sha": "e1a187d5b523a1d84123f637932fd3ffa3267e9c",
-    "short_sha": "e1a187d5b5",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update macOS version number to 15.5 (#29069)",
-    "timestamp": "2025-05-12T19:30:00-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/policies/latest-macos.yml"
     ]
   }
 ]

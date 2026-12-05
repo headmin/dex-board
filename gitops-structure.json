@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-04T20:03:55Z",
+  "generated": "2026-12-05T05:09:50Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "84dc16b11c56224600a6d80ab802d4a0b6e5c11e",
-    "short_sha": "84dc16b11c",
-    "message": "Auto-patch iMazing on Macs when the app is closed (#60706)",
-    "timestamp": "2026-12-03T12:48:24-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/84dc16b11c56224600a6d80ab802d4a0b6e5c11e"
+    "sha": "5120a2346fdd1e837c9ff76596ef9d6b2a18af50",
+    "short_sha": "5120a2346f",
+    "message": "Keep retrying the Fleet Desktop.app install after failed attempts (#60891)",
+    "timestamp": "2026-12-04T14:48:41-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/5120a2346fdd1e837c9ff76596ef9d6b2a18af50"
   },
   "fleets": [
     {
