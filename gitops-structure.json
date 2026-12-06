@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-05T23:36:58Z",
+  "generated": "2026-12-06T04:49:34Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "5120a2346fdd1e837c9ff76596ef9d6b2a18af50",
-    "short_sha": "5120a2346f",
-    "message": "Keep retrying the Fleet Desktop.app install after failed attempts (#60891)",
-    "timestamp": "2026-12-04T14:48:41-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/5120a2346fdd1e837c9ff76596ef9d6b2a18af50"
+    "sha": "369705e6f4ccc14b9548def40501e3f2509ad0bf",
+    "short_sha": "369705e6f4",
+    "message": "Bump Linux Claude Desktop patch policy to 18.35363.2 (#60949)",
+    "timestamp": "2026-12-05T20:43:10-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/369705e6f4ccc14b9548def40501e3f2509ad0bf"
   },
   "fleets": [
     {

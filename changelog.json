@@ -1,5 +1,18 @@
 [
   {
+    "sha": "369705e6f4ccc14b9548def40501e3f2509ad0bf",
+    "short_sha": "369705e6f4",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux Claude Desktop patch policy to 18.35363.2 (#60949)",
+    "timestamp": "2026-12-05T20:43:10-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "5120a2346fdd1e837c9ff76596ef9d6b2a18af50",
     "short_sha": "5120a2346f",
     "author": "Allen Houchins",
@@ -7305,19 +7318,6 @@
       "it-and-security/lib/all/labels/rpm-based-linux-hosts.yml",
       "it-and-security/lib/all/labels/santa-test-devices.yml",
       "it-and-security/lib/all/labels/x86-based-windows-hosts.yml"
-    ]
-  },
-  {
-    "sha": "98151f3e38014cdb2ff528d82711f5ed34487ce4",
-    "short_sha": "98151f3e38",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update 1Password macOS version number to 8.10.76 (#29096)",
-    "timestamp": "2025-05-13T13:20:32-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/policies/update-1password.yml"
     ]
   }
 ]
