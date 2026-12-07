@@ -1,5 +1,33 @@
 [
   {
+    "sha": "a932df3bd7c7db62354d351052de7e9f94671afe",
+    "short_sha": "a932df3bd7",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Fix auto-patch for iMazing, Suspicious Package, and Windows App on Macs (#61026)",
+    "timestamp": "2026-12-07T09:23:55-06:00",
+    "insertions": 4,
+    "deletions": 0,
+    "files": [
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
+    "sha": "82ae7f0b3d19f9da357398c4febd69db347a7c72",
+    "short_sha": "82ae7f0b3d",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Auto-patch iMazing Profile Editor, Suspicious Package, and Windows App on Macs (#60996)",
+    "timestamp": "2026-12-07T00:30:56-06:00",
+    "insertions": 46,
+    "deletions": 0,
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/all/labels/macs-with-fleet-maintained-apps-installed.yml",
+      "it-and-security/lib/macos/policies/patch-fleet-maintained-apps.yml"
+    ]
+  },
+  {
     "sha": "369705e6f4ccc14b9548def40501e3f2509ad0bf",
     "short_sha": "369705e6f4",
     "author": "Allen Houchins",
@@ -7285,39 +7313,6 @@
       "it-and-security/teams/personal-mobile-devices.yml",
       "it-and-security/teams/workstations-canary.yml",
       "it-and-security/teams/workstations.yml"
-    ]
-  },
-  {
-    "sha": "b012a0be6729290dbf9fe93b6662ee2969afdafe",
-    "short_sha": "b012a0be67",
-    "author": "Noah Talerman",
-    "email": "47070608+noahtalerman@users.noreply.github.com",
-    "message": "Uninstall fleetd scripts: \"fleetd\" (#29196)",
-    "timestamp": "2025-05-15T18:48:14-04:00",
-    "insertions": 8,
-    "deletions": 8,
-    "files": [
-      "it-and-security/lib/linux/scripts/uninstall-fleetd-linux.sh",
-      "it-and-security/lib/macos/scripts/uninstall-fleetd-macos.sh",
-      "it-and-security/lib/windows/scripts/uninstall-fleetd-windows.ps1"
-    ]
-  },
-  {
-    "sha": "476a369924dc55438d90add9da474e926cc76cdb",
-    "short_sha": "476a369924",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Updated target platforms on labels (#29167)",
-    "timestamp": "2025-05-15T14:09:35-05:00",
-    "insertions": 6,
-    "deletions": 0,
-    "files": [
-      "it-and-security/lib/all/labels/arm-based-windows-hosts.yml",
-      "it-and-security/lib/all/labels/debian-based-linux-hosts.yml",
-      "it-and-security/lib/all/labels/macs-with-1password-installed.yml",
-      "it-and-security/lib/all/labels/rpm-based-linux-hosts.yml",
-      "it-and-security/lib/all/labels/santa-test-devices.yml",
-      "it-and-security/lib/all/labels/x86-based-windows-hosts.yml"
     ]
   }
 ]
