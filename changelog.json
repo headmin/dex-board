@@ -1,5 +1,18 @@
 [
   {
+    "sha": "51d8c9772fe8a918d0d5f1a0d561b1317f9a17e3",
+    "short_sha": "51d8c9772f",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux Claude Desktop patch policy to 18.57950.1 (#61375)",
+    "timestamp": "2026-12-09T20:40:22-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "a932df3bd7c7db62354d351052de7e9f94671afe",
     "short_sha": "a932df3bd7",
     "author": "Allen Houchins",
@@ -7291,28 +7304,6 @@
     "deletions": 1,
     "files": [
       "it-and-security/default.yml"
-    ]
-  },
-  {
-    "sha": "130b99e377c088c94d28f8c78c1b896440631082",
-    "short_sha": "130b99e377",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Updated software and operating system version strings (#29273)",
-    "timestamp": "2025-05-19T15:50:48-05:00",
-    "insertions": 18,
-    "deletions": 18,
-    "files": [
-      "it-and-security/lib/macos/policies/update-firefox.yml",
-      "it-and-security/lib/macos/policies/update-slack.yml",
-      "it-and-security/lib/macos/software/mozilla-firefox.yml",
-      "it-and-security/lib/macos/software/santa.yml",
-      "it-and-security/lib/windows/policies/update-1password.yml",
-      "it-and-security/lib/windows/software/slack.yml",
-      "it-and-security/teams/company-owned-mobile-devices.yml",
-      "it-and-security/teams/personal-mobile-devices.yml",
-      "it-and-security/teams/workstations-canary.yml",
-      "it-and-security/teams/workstations.yml"
     ]
   }
 ]
