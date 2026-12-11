@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-11T05:29:49Z",
+  "generated": "2026-12-11T22:39:29Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "8e341a4865a534bf1ba73365b30f6b4241902cf7",
-    "short_sha": "8e341a4865",
-    "message": "Bump Linux Claude Desktop patch policy to 18.57950.2 (#61445)",
-    "timestamp": "2026-12-10T09:12:28-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/8e341a4865a534bf1ba73365b30f6b4241902cf7"
+    "sha": "4c52707085f5e88b41ba410eebe6c274660cee2f",
+    "short_sha": "4c52707085",
+    "message": "Dogfood: turn off DEX report automations and remove unused DEX reports (#61633)",
+    "timestamp": "2026-12-11T13:21:51-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/4c52707085f5e88b41ba410eebe6c274660cee2f"
   },
   "fleets": [
     {
@@ -378,6 +378,13 @@
           "name": "Software Update settings",
           "file": "it-and-security/lib/ios/declaration-profiles/Software Update settings.json",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/ios/declaration-profiles/Software Update settings.json"
+        }
+      ],
+      "managed_app_configurations": [
+        {
+          "name": "okta-verify",
+          "file": "it-and-security/lib/ios/managed-app-configurations/okta-verify.xml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/ios/managed-app-configurations/okta-verify.xml"
         }
       ]
     },
@@ -1180,10 +1187,11 @@
     "policies": 51,
     "reports": 22,
     "scripts": 33,
+    "managed_app_configurations": 1,
     "software": 12,
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 215
+    "total_files": 216
   }
 }
