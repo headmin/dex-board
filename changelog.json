@@ -1,5 +1,18 @@
 [
   {
+    "sha": "8e341a4865a534bf1ba73365b30f6b4241902cf7",
+    "short_sha": "8e341a4865",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux Claude Desktop patch policy to 18.57950.2 (#61445)",
+    "timestamp": "2026-12-10T09:12:28-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "51d8c9772fe8a918d0d5f1a0d561b1317f9a17e3",
     "short_sha": "51d8c9772f",
     "author": "Allen Houchins",
@@ -7291,19 +7304,6 @@
     "deletions": 1,
     "files": [
       "it-and-security/lib/macos/policies/update-1password.yml"
-    ]
-  },
-  {
-    "sha": "f29dde3a66a55bfd677979f259ec985ee46fadcb",
-    "short_sha": "f29dde3a66",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Updated support contact URL (#29298)",
-    "timestamp": "2025-05-22T08:57:26-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/default.yml"
     ]
   }
 ]
