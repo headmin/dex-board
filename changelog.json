@@ -1,5 +1,31 @@
 [
   {
+    "sha": "8906fb10b01c06731590c3824c0e2f24687e8ad6",
+    "short_sha": "8906fb10b0",
+    "author": "Sam Pfluger",
+    "email": "108141731+Sampfluger88@users.noreply.github.com",
+    "message": "Handbook: Marketing to Product marketing (#61414)",
+    "timestamp": "2026-12-14T07:58:09-08:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/macos/configuration-profiles/google-chrome-managed-bookmarks.mobileconfig"
+    ]
+  },
+  {
+    "sha": "6286983698ff6488a7ea87bc4e4c9b0790a1e75c",
+    "short_sha": "6286983698",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Dogfood: fail macOS 15 in OS up-to-date policy (#61759)",
+    "timestamp": "2026-12-14T09:26:31-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/macos/policies/latest-macos.yml"
+    ]
+  },
+  {
     "sha": "8bc49932b16400c35288cc40c896d53f67f73eac",
     "short_sha": "8bc49932b1",
     "author": "Allen Houchins",
@@ -7256,35 +7282,6 @@
       "it-and-security/lib/windows/configuration-profiles/{enable-firewall-all-domains.xml => Enable firewall.xml}",
       "it-and-security/lib/windows/configuration-profiles/{password.xml => Password settings.xml}",
       "it-and-security/lib/windows/configuration-profiles/autoset-time-date.xml",
-      "it-and-security/teams/workstations-canary.yml",
-      "it-and-security/teams/workstations.yml"
-    ]
-  },
-  {
-    "sha": "88149a7bc3836f2b2afc5dc04961b68c5bbba825",
-    "short_sha": "88149a7bc3",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Fix Windows configuration profile  (#29658)",
-    "timestamp": "2025-05-30T21:37:29-05:00",
-    "insertions": 7,
-    "deletions": 13,
-    "files": [
-      "it-and-security/lib/windows/configuration-profiles/password.xml"
-    ]
-  },
-  {
-    "sha": "be0234bfcc738ac5c1e7ffb2ec35f76d99152d2f",
-    "short_sha": "be0234bfcc",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Self-service overhaul (#29598)",
-    "timestamp": "2025-05-30T08:51:00-05:00",
-    "insertions": 65,
-    "deletions": 1,
-    "files": [
-      "it-and-security/default.yml",
-      "it-and-security/lib/all/labels/apple-silicon-macos-hosts.yml",
       "it-and-security/teams/workstations-canary.yml",
       "it-and-security/teams/workstations.yml"
     ]

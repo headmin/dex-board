@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14T02:54:13Z",
+  "generated": "2026-12-14T23:53:18Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "8bc49932b16400c35288cc40c896d53f67f73eac",
-    "short_sha": "8bc49932b1",
-    "message": "Bump Linux OS up-to-date policy: openSUSE Leap 16.0->16.1 (#61698)",
-    "timestamp": "2026-12-13T08:52:20-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/8bc49932b16400c35288cc40c896d53f67f73eac"
+    "sha": "8906fb10b01c06731590c3824c0e2f24687e8ad6",
+    "short_sha": "8906fb10b0",
+    "message": "Handbook: Marketing to Product marketing (#61414)",
+    "timestamp": "2026-12-14T07:58:09-08:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/8906fb10b01c06731590c3824c0e2f24687e8ad6"
   },
   "fleets": [
     {
