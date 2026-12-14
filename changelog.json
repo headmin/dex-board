@@ -1,5 +1,18 @@
 [
   {
+    "sha": "8bc49932b16400c35288cc40c896d53f67f73eac",
+    "short_sha": "8bc49932b1",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux OS up-to-date policy: openSUSE Leap 16.0->16.1 (#61698)",
+    "timestamp": "2026-12-13T08:52:20-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/latest-linux.yml"
+    ]
+  },
+  {
     "sha": "4c52707085f5e88b41ba410eebe6c274660cee2f",
     "short_sha": "4c52707085",
     "author": "Allen Houchins",
@@ -7274,21 +7287,6 @@
       "it-and-security/lib/all/labels/apple-silicon-macos-hosts.yml",
       "it-and-security/teams/workstations-canary.yml",
       "it-and-security/teams/workstations.yml"
-    ]
-  },
-  {
-    "sha": "d3392873d8e040f506188997c95caa9df8a96fe4",
-    "short_sha": "d3392873d8",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Updating Windows configuration profiles (#29590)",
-    "timestamp": "2025-05-29T13:31:44-05:00",
-    "insertions": 13,
-    "deletions": 27,
-    "files": [
-      "it-and-security/lib/windows/configuration-profiles/password.xml",
-      "it-and-security/lib/windows/configuration-profiles/screen-lock.xml",
-      "it-and-security/teams/workstations-canary.yml"
     ]
   }
 ]

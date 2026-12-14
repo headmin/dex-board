@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-13T07:12:28Z",
+  "generated": "2026-12-14T02:54:13Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "4c52707085f5e88b41ba410eebe6c274660cee2f",
-    "short_sha": "4c52707085",
-    "message": "Dogfood: turn off DEX report automations and remove unused DEX reports (#61633)",
-    "timestamp": "2026-12-11T13:21:51-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/4c52707085f5e88b41ba410eebe6c274660cee2f"
+    "sha": "8bc49932b16400c35288cc40c896d53f67f73eac",
+    "short_sha": "8bc49932b1",
+    "message": "Bump Linux OS up-to-date policy: openSUSE Leap 16.0->16.1 (#61698)",
+    "timestamp": "2026-12-13T08:52:20-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/8bc49932b16400c35288cc40c896d53f67f73eac"
   },
   "fleets": [
     {
