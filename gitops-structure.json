@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14T23:53:18Z",
+  "generated": "2026-12-15T17:36:02Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "8906fb10b01c06731590c3824c0e2f24687e8ad6",
-    "short_sha": "8906fb10b0",
-    "message": "Handbook: Marketing to Product marketing (#61414)",
-    "timestamp": "2026-12-14T07:58:09-08:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/8906fb10b01c06731590c3824c0e2f24687e8ad6"
+    "sha": "18354c40253c93f1927eb8ed9330bfae2c9787a1",
+    "short_sha": "18354c4025",
+    "message": "Require latest iOS and iPadOS within 21 days on dogfood mobile fleets (#61891)",
+    "timestamp": "2026-12-15T09:44:15-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/18354c40253c93f1927eb8ed9330bfae2c9787a1"
   },
   "fleets": [
     {
