@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T08:15:45Z",
+  "generated": "2026-12-16T20:34:38Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
-    "short_sha": "b061fc2888",
-    "message": "Windows - Add Chrome managed bookmarks & disable ad telemetry (#61921)",
-    "timestamp": "2026-12-15T16:14:35-05:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/b061fc2888fbe9665f447c65287bfcc227ad1c85"
+    "sha": "99e36c46ee50ea16ef280e163ce72e54da8ed55e",
+    "short_sha": "99e36c46ee",
+    "message": "Dogfood: report and policy for duplicate app copies, plus guide (#62062)",
+    "timestamp": "2026-12-16T11:59:24-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/99e36c46ee50ea16ef280e163ce72e54da8ed55e"
   },
   "fleets": [
     {
@@ -832,6 +832,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/macos-minor-update-queued.yml"
         },
         {
+          "name": "no-duplicate-app-copies",
+          "file": "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/no-duplicate-app-copies.yml"
+        },
+        {
           "name": "nudge-removed",
           "file": "it-and-security/lib/macos/policies/nudge-removed.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/nudge-removed.yml"
@@ -882,6 +887,11 @@
           "name": "collect-default-browser",
           "file": "it-and-security/lib/macos/reports/collect-default-browser.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-default-browser.yml"
+        },
+        {
+          "name": "collect-duplicate-app-copies",
+          "file": "it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml"
         },
         {
           "name": "collect-macos-27-incompatible-apps",
@@ -1081,6 +1091,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/disk-space-check.yml"
         },
         {
+          "name": "no-duplicate-app-copies",
+          "file": "it-and-security/lib/windows/policies/no-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/no-duplicate-app-copies.yml"
+        },
+        {
           "name": "patch-fleet-maintained-apps",
           "file": "it-and-security/lib/windows/policies/patch-fleet-maintained-apps.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/policies/patch-fleet-maintained-apps.yml"
@@ -1126,6 +1141,11 @@
           "name": "all-x86-hosts",
           "file": "it-and-security/lib/windows/reports/all-x86-hosts.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/reports/all-x86-hosts.yml"
+        },
+        {
+          "name": "collect-duplicate-app-copies",
+          "file": "it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml"
         },
         {
           "name": "collect-windows-11-hardware-readiness",
@@ -1199,14 +1219,14 @@
     "declaration_profiles": 8,
     "icons": 6,
     "labels": 27,
-    "policies": 51,
-    "reports": 22,
+    "policies": 53,
+    "reports": 24,
     "scripts": 33,
     "managed_app_configurations": 1,
     "software": 12,
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 219
+    "total_files": 223
   }
 }

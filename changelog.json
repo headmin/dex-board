@@ -1,5 +1,36 @@
 [
   {
+    "sha": "99e36c46ee50ea16ef280e163ce72e54da8ed55e",
+    "short_sha": "99e36c46ee",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Dogfood: report and policy for duplicate app copies, plus guide (#62062)",
+    "timestamp": "2026-12-16T11:59:24-06:00",
+    "insertions": 87,
+    "deletions": 0,
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml",
+      "it-and-security/lib/macos/reports/collect-duplicate-app-copies.yml",
+      "it-and-security/lib/windows/policies/no-duplicate-app-copies.yml",
+      "it-and-security/lib/windows/reports/collect-duplicate-app-copies.yml"
+    ]
+  },
+  {
+    "sha": "9293aed956fce68760db621222e2f68ea7403e2b",
+    "short_sha": "9293aed956",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Bump Linux Claude Desktop patch policy to 19.28495.1 (#62006)",
+    "timestamp": "2026-12-16T09:10:01-06:00",
+    "insertions": 1,
+    "deletions": 1,
+    "files": [
+      "it-and-security/lib/linux/policies/update-claude.yml"
+    ]
+  },
+  {
     "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
     "short_sha": "b061fc2888",
     "author": "Deelan Sabido",
@@ -7237,41 +7268,6 @@
     "deletions": 2,
     "files": [
       "it-and-security/lib/macos/queries/collect-santa-denied-logs.yml"
-    ]
-  },
-  {
-    "sha": "2aa4a3c1b0ecb513e9e53e9e12dba283f6d8d80a",
-    "short_sha": "2aa4a3c1b0",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Santa updates (#29801)",
-    "timestamp": "2025-06-06T14:27:41-05:00",
-    "insertions": 11,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/configuration-profiles/santa-configuration.mobileconfig",
-      "it-and-security/lib/macos/configuration-profiles/santa-rules.mobileconfig",
-      "it-and-security/teams/workstations-canary.yml"
-    ]
-  },
-  {
-    "sha": "c24c5cf80434eca18c442797f18de7afba04902a",
-    "short_sha": "c24c5cf804",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Santa deployment changes (#29799)",
-    "timestamp": "2025-06-06T13:46:44-05:00",
-    "insertions": 513,
-    "deletions": 3,
-    "files": [
-      "it-and-security/lib/macos/configuration-profiles/santa-configuration-moroz.mobileconfig",
-      "it-and-security/lib/macos/configuration-profiles/santa-configuration.mobileconfig",
-      "it-and-security/lib/macos/configuration-profiles/santa-rules.mobileconfig",
-      "it-and-security/lib/macos/policies/install-santa-extension.yml",
-      "it-and-security/lib/macos/queries/collect-santa-denied-logs.yml",
-      "it-and-security/lib/macos/scripts/install-santa-extension.sh",
-      "it-and-security/lib/macos/software/santa.yml",
-      "it-and-security/teams/workstations-canary.yml"
     ]
   }
 ]
