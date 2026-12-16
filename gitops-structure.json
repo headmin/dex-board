@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-15T17:36:02Z",
+  "generated": "2026-12-16T08:15:45Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "18354c40253c93f1927eb8ed9330bfae2c9787a1",
-    "short_sha": "18354c4025",
-    "message": "Require latest iOS and iPadOS within 21 days on dogfood mobile fleets (#61891)",
-    "timestamp": "2026-12-15T09:44:15-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/18354c40253c93f1927eb8ed9330bfae2c9787a1"
+    "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
+    "short_sha": "b061fc2888",
+    "message": "Windows - Add Chrome managed bookmarks & disable ad telemetry (#61921)",
+    "timestamp": "2026-12-15T16:14:35-05:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/b061fc2888fbe9665f447c65287bfcc227ad1c85"
   },
   "fleets": [
     {
@@ -1007,6 +1007,21 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/configuration-profiles/Enable firewall.xml"
         },
         {
+          "name": "Google Chrome managed bookmarks (Windows)",
+          "file": "it-and-security/lib/windows/configuration-profiles/Google Chrome managed bookmarks (Windows).xml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/configuration-profiles/Google Chrome managed bookmarks (Windows).xml"
+        },
+        {
+          "name": "Limit ad tracking (Device)",
+          "file": "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (Device).xml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/configuration-profiles/Limit ad tracking (Device).xml"
+        },
+        {
+          "name": "Limit ad tracking (User)",
+          "file": "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (User).xml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/configuration-profiles/Limit ad tracking (User).xml"
+        },
+        {
           "name": "Password settings",
           "file": "it-and-security/lib/windows/configuration-profiles/Password settings.xml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/windows/configuration-profiles/Password settings.xml"
@@ -1180,7 +1195,7 @@
     ],
     "fleets": 6,
     "agent_options": 2,
-    "configuration_profiles": 43,
+    "configuration_profiles": 46,
     "declaration_profiles": 8,
     "icons": 6,
     "labels": 27,
@@ -1192,6 +1207,6 @@
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 216
+    "total_files": 219
   }
 }

@@ -1,5 +1,21 @@
 [
   {
+    "sha": "b061fc2888fbe9665f447c65287bfcc227ad1c85",
+    "short_sha": "b061fc2888",
+    "author": "Deelan Sabido",
+    "email": "deelan@sabido.ca",
+    "message": "Windows - Add Chrome managed bookmarks & disable ad telemetry (#61921)",
+    "timestamp": "2026-12-15T16:14:35-05:00",
+    "insertions": 108,
+    "deletions": 0,
+    "files": [
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/windows/configuration-profiles/Google Chrome managed bookmarks (Windows).xml",
+      "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (Device).xml",
+      "it-and-security/lib/windows/configuration-profiles/Limit ad tracking (User).xml"
+    ]
+  },
+  {
     "sha": "18354c40253c93f1927eb8ed9330bfae2c9787a1",
     "short_sha": "18354c4025",
     "author": "Allen Houchins",
@@ -7256,26 +7272,6 @@
       "it-and-security/lib/macos/scripts/install-santa-extension.sh",
       "it-and-security/lib/macos/software/santa.yml",
       "it-and-security/teams/workstations-canary.yml"
-    ]
-  },
-  {
-    "sha": "9d30086dfe4feafbeaa714ad9cc1fae91a134c0c",
-    "short_sha": "9d30086dfe",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Updated profile names for better readability in Fleet UI (#29796)",
-    "timestamp": "2025-06-06T11:27:33-05:00",
-    "insertions": 5,
-    "deletions": 5,
-    "files": [
-      "it-and-security/lib/ios/configuration-profiles/lock-screen-message.mobileconfig",
-      "it-and-security/lib/ios/declaration-profiles/{passcode-settings.json => Passcode settings.json}",
-      "it-and-security/lib/ios/declaration-profiles/{software-update-settings.json => Software Update settings.json}",
-      "it-and-security/lib/ipados/configuration-profiles/lock-screen-message.mobileconfig",
-      "it-and-security/lib/ipados/declaration-profiles/{passcode-settings.json => Passcode settings.json}",
-      "it-and-security/lib/ipados/declaration-profiles/{software-update-settings.json => Software Update settings.json}",
-      "it-and-security/teams/company-owned-mobile-devices.yml",
-      "it-and-security/teams/personal-mobile-devices.yml"
     ]
   }
 ]
