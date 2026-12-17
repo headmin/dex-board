@@ -1,5 +1,18 @@
 [
   {
+    "sha": "6108bd01e7f4215bacf241de05251be6a031179b",
+    "short_sha": "6108bd01e7",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Dogfood: skip Library and hidden-folder copies on every volume in duplicate app policy (#62135)",
+    "timestamp": "2026-12-16T22:36:56-06:00",
+    "insertions": 2,
+    "deletions": 2,
+    "files": [
+      "it-and-security/lib/macos/policies/no-duplicate-app-copies.yml"
+    ]
+  },
+  {
     "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
     "short_sha": "241dc2d9ae",
     "author": "Allen Houchins",
@@ -7254,20 +7267,6 @@
       "it-and-security/lib/macos/software/fleet_keynote_theme.yml",
       "it-and-security/teams/workstations-canary.yml",
       "it-and-security/teams/workstations.yml"
-    ]
-  },
-  {
-    "sha": "1c5700a8c47b06dbe1ea86498e4066016aa77489",
-    "short_sha": "1c5700a8c4",
-    "author": "Lucas Manuel Rodriguez",
-    "email": "lucas@fleetdm.com",
-    "message": "Microsoft Compliance Partner backend changes (#29540)",
-    "timestamp": "2025-06-11T14:22:46-03:00",
-    "insertions": 61,
-    "deletions": 0,
-    "files": [
-      "it-and-security/lib/macos/configuration-profiles/company-portal-single-signon-extension.mobileconfig",
-      "it-and-security/lib/macos/scripts/user-enroll-entra-company-portal.sh"
     ]
   }
 ]

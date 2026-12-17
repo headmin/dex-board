@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-17T03:53:36Z",
+  "generated": "2026-12-17T12:04:21Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
-    "short_sha": "241dc2d9ae",
-    "message": "Dogfood: add Jailbreak suspected label (#62122)",
-    "timestamp": "2026-12-16T17:24:11-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f"
+    "sha": "6108bd01e7f4215bacf241de05251be6a031179b",
+    "short_sha": "6108bd01e7",
+    "message": "Dogfood: skip Library and hidden-folder copies on every volume in duplicate app policy (#62135)",
+    "timestamp": "2026-12-16T22:36:56-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/6108bd01e7f4215bacf241de05251be6a031179b"
   },
   "fleets": [
     {
