@@ -1,5 +1,39 @@
 [
   {
+    "sha": "d041574e3b4dcc8520851296d894ba533e0e74ec",
+    "short_sha": "d041574e3b",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Keynote collaboration with Managed Apple Accounts (handbook, Macs, and mobile fleets) (#61337)",
+    "timestamp": "2026-12-17T13:58:37-06:00",
+    "insertions": 50,
+    "deletions": 0,
+    "files": [
+      "it-and-security/fleets/company-owned-mobile-devices.yml",
+      "it-and-security/fleets/personal-mobile-devices.yml",
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/macos/policies/keynote-installed.yml"
+    ]
+  },
+  {
+    "sha": "a76f7baf56b180b71dab74377b29cef64bad29f2",
+    "short_sha": "a76f7baf56",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Detect Managed Apple Accounts for iCloud on workstations (#61338)",
+    "timestamp": "2026-12-17T13:50:37-06:00",
+    "insertions": 71,
+    "deletions": 2,
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/fleets/workstations.yml",
+      "it-and-security/lib/all/labels/macs-signed-in-with-managed-apple-account.yml",
+      "it-and-security/lib/macos/configuration-profiles/disable-icloud-desktop-and-documents.mobileconfig",
+      "it-and-security/lib/macos/configuration-profiles/misc.mobileconfig",
+      "it-and-security/lib/macos/policies/icloud-managed-apple-account.yml"
+    ]
+  },
+  {
     "sha": "6108bd01e7f4215bacf241de05251be6a031179b",
     "short_sha": "6108bd01e7",
     "author": "Allen Houchins",
@@ -7236,37 +7270,6 @@
       "it-and-security/lib/macos/queries/collect-santa-denied-logs.yml",
       "it-and-security/lib/macos/queries/detect-apns-certificate.yml",
       "it-and-security/lib/macos/queries/detect-apple-intelligence.yml"
-    ]
-  },
-  {
-    "sha": "0f68a2d2c4534a13378573eec2d171bea670024d",
-    "short_sha": "0f68a2d2c4",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Added additional logic for Keynote theme installer (#30029)",
-    "timestamp": "2025-06-15T21:54:48-05:00",
-    "insertions": 481,
-    "deletions": 0,
-    "files": [
-      "it-and-security/default.yml",
-      "it-and-security/lib/all/labels/keynote-installed.yml",
-      "it-and-security/lib/macos/scripts/refetch_host.sh",
-      "it-and-security/lib/macos/software/fleet_keynote_theme.yml"
-    ]
-  },
-  {
-    "sha": "acf8274ba985de9ea269de3003ab4d3eda668920",
-    "short_sha": "acf8274ba9",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Add Fleet's Keynote them to self-service (#30008)",
-    "timestamp": "2025-06-13T16:01:12-05:00",
-    "insertions": 5,
-    "deletions": 0,
-    "files": [
-      "it-and-security/lib/macos/software/fleet_keynote_theme.yml",
-      "it-and-security/teams/workstations-canary.yml",
-      "it-and-security/teams/workstations.yml"
     ]
   }
 ]

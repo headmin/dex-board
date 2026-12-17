@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-17T12:04:21Z",
+  "generated": "2026-12-17T21:37:29Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "6108bd01e7f4215bacf241de05251be6a031179b",
-    "short_sha": "6108bd01e7",
-    "message": "Dogfood: skip Library and hidden-folder copies on every volume in duplicate app policy (#62135)",
-    "timestamp": "2026-12-16T22:36:56-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/6108bd01e7f4215bacf241de05251be6a031179b"
+    "sha": "d041574e3b4dcc8520851296d894ba533e0e74ec",
+    "short_sha": "d041574e3b",
+    "message": "Keynote collaboration with Managed Apple Accounts (handbook, Macs, and mobile fleets) (#61337)",
+    "timestamp": "2026-12-17T13:58:37-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/d041574e3b4dcc8520851296d894ba533e0e74ec"
   },
   "fleets": [
     {
@@ -171,6 +171,11 @@
           "name": "macs-excluded-from-external-storage-restrictions",
           "file": "it-and-security/lib/all/labels/macs-excluded-from-external-storage-restrictions.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/macs-excluded-from-external-storage-restrictions.yml"
+        },
+        {
+          "name": "macs-signed-in-with-managed-apple-account",
+          "file": "it-and-security/lib/all/labels/macs-signed-in-with-managed-apple-account.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/macs-signed-in-with-managed-apple-account.yml"
         },
         {
           "name": "macs-with-1password-installed",
@@ -614,6 +619,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/configuration-profiles/disable-guest-shares.mobileconfig"
         },
         {
+          "name": "disable-icloud-desktop-and-documents",
+          "file": "it-and-security/lib/macos/configuration-profiles/disable-icloud-desktop-and-documents.mobileconfig",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/configuration-profiles/disable-icloud-desktop-and-documents.mobileconfig"
+        },
+        {
           "name": "disable-internet-sharing",
           "file": "it-and-security/lib/macos/configuration-profiles/disable-internet-sharing.mobileconfig",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/configuration-profiles/disable-internet-sharing.mobileconfig"
@@ -812,6 +822,11 @@
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/gatekeeper-enabled.yml"
         },
         {
+          "name": "icloud-managed-apple-account",
+          "file": "it-and-security/lib/macos/policies/icloud-managed-apple-account.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/icloud-managed-apple-account.yml"
+        },
+        {
           "name": "install-fleet-desktop-launch-agent",
           "file": "it-and-security/lib/macos/policies/install-fleet-desktop-launch-agent.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/install-fleet-desktop-launch-agent.yml"
@@ -820,6 +835,11 @@
           "name": "install-santa-extension",
           "file": "it-and-security/lib/macos/policies/install-santa-extension.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/install-santa-extension.yml"
+        },
+        {
+          "name": "keynote-installed",
+          "file": "it-and-security/lib/macos/policies/keynote-installed.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/macos/policies/keynote-installed.yml"
         },
         {
           "name": "latest-macos",
@@ -1220,11 +1240,11 @@
     ],
     "fleets": 6,
     "agent_options": 2,
-    "configuration_profiles": 46,
+    "configuration_profiles": 47,
     "declaration_profiles": 8,
     "icons": 6,
-    "labels": 28,
-    "policies": 53,
+    "labels": 29,
+    "policies": 55,
     "reports": 24,
     "scripts": 33,
     "managed_app_configurations": 1,
@@ -1232,6 +1252,6 @@
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 224
+    "total_files": 228
   }
 }
