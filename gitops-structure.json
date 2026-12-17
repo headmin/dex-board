@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16T20:34:38Z",
+  "generated": "2026-12-17T03:53:36Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "99e36c46ee50ea16ef280e163ce72e54da8ed55e",
-    "short_sha": "99e36c46ee",
-    "message": "Dogfood: report and policy for duplicate app copies, plus guide (#62062)",
-    "timestamp": "2026-12-16T11:59:24-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/99e36c46ee50ea16ef280e163ce72e54da8ed55e"
+    "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
+    "short_sha": "241dc2d9ae",
+    "message": "Dogfood: add Jailbreak suspected label (#62122)",
+    "timestamp": "2026-12-16T17:24:11-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f"
   },
   "fleets": [
     {
@@ -141,6 +141,11 @@
           "name": "idp-group-saml-aws-vpn",
           "file": "it-and-security/lib/all/labels/idp-group-saml-aws-vpn.yml",
           "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/idp-group-saml-aws-vpn.yml"
+        },
+        {
+          "name": "jailbreak-suspected",
+          "file": "it-and-security/lib/all/labels/jailbreak-suspected.yml",
+          "url": "https://github.com/fleetdm/fleet/blob/main/it-and-security/lib/all/labels/jailbreak-suspected.yml"
         },
         {
           "name": "keynote-installed",
@@ -1218,7 +1223,7 @@
     "configuration_profiles": 46,
     "declaration_profiles": 8,
     "icons": 6,
-    "labels": 27,
+    "labels": 28,
     "policies": 53,
     "reports": 24,
     "scripts": 33,
@@ -1227,6 +1232,6 @@
     "commands": 1,
     "enrollment_profiles": 1,
     "misc": 2,
-    "total_files": 223
+    "total_files": 224
   }
 }

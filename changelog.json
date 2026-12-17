@@ -1,5 +1,58 @@
 [
   {
+    "sha": "241dc2d9ae5702935dc7827e0f9a1c79a0c1a08f",
+    "short_sha": "241dc2d9ae",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Dogfood: add Jailbreak suspected label (#62122)",
+    "timestamp": "2026-12-16T17:24:11-06:00",
+    "insertions": 8,
+    "deletions": 0,
+    "files": [
+      "it-and-security/default.yml",
+      "it-and-security/lib/all/labels/jailbreak-suspected.yml"
+    ]
+  },
+  {
+    "sha": "9c24b2b6980c7bb4fcc1687f9e1f04bfa3ca45c0",
+    "short_sha": "9c24b2b698",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Dogfood: rename Jailbreak status vital to Jailbroken (#62121)",
+    "timestamp": "2026-12-16T17:12:33-06:00",
+    "insertions": 2,
+    "deletions": 2,
+    "files": [
+      "it-and-security/default.yml"
+    ]
+  },
+  {
+    "sha": "e7446867d4df9e40eeae49dc4bf1c45b28f8d546",
+    "short_sha": "e7446867d4",
+    "author": "Allen Houchins",
+    "email": "32207388+allenhouchins@users.noreply.github.com",
+    "message": "Add Jailbreak status custom host vital to dogfood (#62105)",
+    "timestamp": "2026-12-16T16:03:53-06:00",
+    "insertions": 2,
+    "deletions": 0,
+    "files": [
+      "it-and-security/default.yml"
+    ]
+  },
+  {
+    "sha": "8dc66cd15e6cb44598bc94687879def31b6dcacf",
+    "short_sha": "8dc66cd15e",
+    "author": "Harrison Ravazzolo",
+    "email": "38767391+harrisonravazzolo@users.noreply.github.com",
+    "message": "Add miso to excluded storage restrictions (#62098)",
+    "timestamp": "2026-12-16T12:50:37-08:00",
+    "insertions": 1,
+    "deletions": 0,
+    "files": [
+      "it-and-security/lib/all/labels/macs-excluded-from-external-storage-restrictions.yml"
+    ]
+  },
+  {
     "sha": "99e36c46ee50ea16ef280e163ce72e54da8ed55e",
     "short_sha": "99e36c46ee",
     "author": "Allen Houchins",
@@ -7215,59 +7268,6 @@
     "files": [
       "it-and-security/lib/macos/configuration-profiles/company-portal-single-signon-extension.mobileconfig",
       "it-and-security/lib/macos/scripts/user-enroll-entra-company-portal.sh"
-    ]
-  },
-  {
-    "sha": "559f511dfe629817b5f466048f46762d717dc2e1",
-    "short_sha": "559f511dfe",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update Santa configuration (#29900)",
-    "timestamp": "2025-06-10T16:43:15-05:00",
-    "insertions": 91,
-    "deletions": 101,
-    "files": [
-      "it-and-security/lib/macos/configuration-profiles/santa-configuration.mobileconfig"
-    ]
-  },
-  {
-    "sha": "0c02ace489848b56e6a1bfb175a94c2a85d87147",
-    "short_sha": "0c02ace489",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update 1Password macOS version number to 8.10.80 (#29876)",
-    "timestamp": "2025-06-10T13:17:27-05:00",
-    "insertions": 1,
-    "deletions": 1,
-    "files": [
-      "it-and-security/lib/macos/policies/update-1password.yml"
-    ]
-  },
-  {
-    "sha": "a3c11c91eb704cfd17e9d341c677c570a1937cad",
-    "short_sha": "a3c11c91eb",
-    "author": "Noah Talerman",
-    "email": "47070608+noahtalerman@users.noreply.github.com",
-    "message": "Add Microsoft Teams to self-service (#29858)",
-    "timestamp": "2025-06-10T09:51:10-04:00",
-    "insertions": 12,
-    "deletions": 10,
-    "files": [
-      "it-and-security/teams/workstations-canary.yml",
-      "it-and-security/teams/workstations.yml"
-    ]
-  },
-  {
-    "sha": "c6645843df313479c70cd0966ef52c0f771302a3",
-    "short_sha": "c6645843df",
-    "author": "Allen Houchins",
-    "email": "32207388+allenhouchins@users.noreply.github.com",
-    "message": "Update collect-santa-denied-logs.yml (#29807)",
-    "timestamp": "2025-06-06T15:46:22-05:00",
-    "insertions": 2,
-    "deletions": 2,
-    "files": [
-      "it-and-security/lib/macos/queries/collect-santa-denied-logs.yml"
     ]
   }
 ]
