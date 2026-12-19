@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-19T11:13:41Z",
+  "generated": "2026-12-19T16:14:57Z",
   "source_repo": "fleetdm/fleet",
   "source_path": "it-and-security/",
   "source_url": "https://github.com/fleetdm/fleet/tree/main/it-and-security",
   "latest_commit": {
-    "sha": "d041574e3b4dcc8520851296d894ba533e0e74ec",
-    "short_sha": "d041574e3b",
-    "message": "Keynote collaboration with Managed Apple Accounts (handbook, Macs, and mobile fleets) (#61337)",
-    "timestamp": "2026-12-17T13:58:37-06:00",
-    "commit_url": "https://github.com/fleetdm/fleet/commit/d041574e3b4dcc8520851296d894ba533e0e74ec"
+    "sha": "f8c41f1fbb1bd326b3f6fc603ff42bd214d849cb",
+    "short_sha": "f8c41f1fbb",
+    "message": "Bump Linux Claude Desktop patch policy to 19.39161.4 (#62420)",
+    "timestamp": "2026-12-19T08:34:48-06:00",
+    "commit_url": "https://github.com/fleetdm/fleet/commit/f8c41f1fbb1bd326b3f6fc603ff42bd214d849cb"
   },
   "fleets": [
     {
